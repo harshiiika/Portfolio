@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Harshika Saxena | Full Stack Developer</title>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- View Counter Badge -->
+    <div class="view-counter">
+        <div class="view-counter-icon">👁️</div>
+        <div class="view-counter-text">
+            <div class="view-counter-label">Total Views</div>
+            <div class="view-counter-number" id="viewCount">
+                <span class="loading">...</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Harshika Saxena</h1>
+            <p class="hero-tagline">Where logic meets creativity — that's my stack.</p>
+            <p class="hero-descriptor">Full Stack Developer | Crafting scalable, human-centered digital systems</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Full Stack | AI/ML | Data Analytics — Let's Build Something Great</a>
+                <a href="#projects" class="btn btn-secondary">View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Live Impact Dashboard</h2>
+            <div class="stats-grid">
+                <div class="stat-card fade-in">
+                    <div class="stat-icon">💻</div>
+                    <div class="stat-number" id="leetcode-solved">150+</div>
+                    <div class="stat-label">LeetCode Problems</div>
+                </div>
+                <div class="stat-card fade-in">
+                    <div class="stat-icon">🔥</div>
+                    <div class="stat-number" id="leetcode-streak">100+</div>
+                    <div class="stat-label">Day Streak</div>
+                </div>
+                <div class="stat-card fade-in">
+                    <div class="stat-icon">🚀</div>
+                    <div class="stat-number" id="github-repos">25+</div>
+                    <div class="stat-label">GitHub Repositories</div>
+                </div>
+                <div class="stat-card fade-in">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-number">7+</div>
+                    <div class="stat-label">Hackathons</div>
+                </div>
+                <div class="stat-card fade-in">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">LinkedIn Connections</div>
+                </div>
+                <div class="stat-card fade-in">
+                    <div class="stat-icon">☕</div>
+                    <div class="stat-number" id="coffee-count">42</div>
+                    <div class="stat-label">Cups This Week</div>
+                </div>
+            </div>
+            
+            <div class="activity-feed fade-in">
+                <div class="status-dot"></div>
+                <div class="activity-text" id="activity-text">
+                    Currently building: StudyMate with React & MongoDB | Learning: Advanced System Design
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section class="timeline-section">
+        <div class="container">
+            <h2 class="section-title fade-in">My Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Apr 2025 – Present</div>
+                        <h3 class="timeline-title">Full Stack Developer Intern</h3>
+                        <p class="timeline-subtitle">Neologicx Resources India Pvt Ltd</p>
+                        <p>Architecting production-ready LMS features serving 200+ concurrent users. Reduced API response times by 30% through advanced optimization.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Mar 2025 – Present</div>
+                        <h3 class="timeline-title">StudyMate Development</h3>
+                        <p class="timeline-subtitle">Flagship Project</p>
+                        <p>Full-stack productivity platform integrating 10+ tools with real-time analytics and sub-500ms response times.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Jun 2024 – Jul 2024</div>
+                        <h3 class="timeline-title">Trainee Software Engineer</h3>
+                        <p class="timeline-subtitle">Tweak Softwares (Remote)</p>
+                        <p>Contributed to Python deployment pipelines, engaged in code reviews, and applied TDD practices for production-grade systems.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 – 2026</div>
+                        <h3 class="timeline-title">B.Tech Computer Science</h3>
+                        <p class="timeline-subtitle">Government Engineering College, Bikaner</p>
+                        <p>CGPA: 8.2/10 | Training & Placement Coordinator | Core Team Member, Echelon Hackathon</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Constellation -->
+    <section class="skills-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Skills Arsenal</h2>
+            <div class="skills-grid">
+                <div class="skill-domain fade-in">
+                    <h3 class="domain-title">🎨 Frontend</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">React</span>
+                        <span class="skill-level">90%</span>
+                        <div class="skill-tooltip">Last used: StudyMate (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-level">95%</span>
+                        <div class="skill-tooltip">Last used: StudyMate (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">HTML/CSS</span>
+                        <span class="skill-level">95%</span>
+                        <div class="skill-tooltip">Last used: LMS UI (Apr 2025)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Bootstrap</span>
+                        <span class="skill-level">85%</span>
+                        <div class="skill-tooltip">Last used: Neologicx LMS (Apr 2025)</div>
+                    </div>
+                </div>
+
+                <div class="skill-domain fade-in">
+                    <h3 class="domain-title">⚙️ Backend</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">Laravel</span>
+                        <span class="skill-level">90%</span>
+                        <div class="skill-tooltip">Last used: Neologicx LMS (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">PHP</span>
+                        <span class="skill-level">88%</span>
+                        <div class="skill-tooltip">Last used: Neologicx LMS (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Java</span>
+                        <span class="skill-level">85%</span>
+                        <div class="skill-tooltip">Last used: SpendWise (Oct 2025)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <span class="skill-level">82%</span>
+                        <div class="skill-tooltip">Last used: Tweak Softwares (Jul 2024)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">RESTful APIs</span>
+                        <span class="skill-level">90%</span>
+                        <div class="skill-tooltip">Last used: JWT Auth (Current)</div>
+                    </div>
+                </div>
+
+                <div class="skill-domain fade-in">
+                    <h3 class="domain-title">📊 Data & Databases</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">MySQL</span>
+                        <span class="skill-level">90%</span>
+                        <div class="skill-tooltip">Last used: Neologicx LMS (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">MongoDB</span>
+                        <span class="skill-level">85%</span>
+                        <div class="skill-tooltip">Last used: StudyMate & SpendWise (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">SQL Optimization</span>
+                        <span class="skill-level">85%</span>
+                        <div class="skill-tooltip">Last used: Query indexing (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">TensorFlow</span>
+                        <span class="skill-level">75%</span>
+                        <div class="skill-tooltip">Last used: Amazon AI/ML Hackathon</div>
+                    </div>
+                </div>
+
+                <div class="skill-domain fade-in">
+                    <h3 class="domain-title">🛠️ DevOps & Tools</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">Docker</span>
+                        <span class="skill-level">78%</span>
+                        <div class="skill-tooltip">Last used: Deployment pipelines (Jul 2024)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Git</span>
+                        <span class="skill-level">92%</span>
+                        <div class="skill-tooltip">Last used: Daily (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Postman</span>
+                        <span class="skill-level">88%</span>
+                        <div class="skill-tooltip">Last used: API Testing (Current)</div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Maven</span>
+                        <span class="skill-level">80%</span>
+                        <div class="skill-tooltip">Last used: SpendWise (Oct 2025)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card fade-in">
+                    <div class="project-image">📚</div>
+                    <div class="project-content">
+                        <h3 class="project-title">StudyMate</h3>
+                        <p class="project-tech">JavaScript, Laravel, MongoDB, Chart.js</p>
+                        <p class="project-description">
+                            Full-stack productivity platform with 10+ integrated tools, real-time analytics, and sub-500ms response times. Serving multiple concurrent users with scalable architecture.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/harshiiika" target="_blank" class="project-link">GitHub</a>
+                            <a href="#contact" class="project-link">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in">
+                    <div class="project-image">💰</div>
+                    <div class="project-content">
+                        <h3 class="project-title">SpendWise</h3>
+                        <p class="project-tech">Java, Swing, MongoDB, Maven</p>
+                        <p class="project-description">
+                            Smart finance application with 7+ expense categories, real-time calculations, and data visualization. Built with SOLID principles and DAO pattern for scalability.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/harshiiika" target="_blank" class="project-link">GitHub</a>
+                            <a href="#contact" class="project-link">Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in">
+                    <div class="project-image">🎓</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Synthesis Official Website</h3>
+                        <p class="project-tech">Laravel, MongoDB, PHP, JWT</p>
+                        <p class="project-description">
+                            Production-ready Learning Management System handling 200+ concurrent users. Features employee management, session scheduling, and course catalog with 99%+ uptime.
+                        </p>
+                        <div class="project-links">
+                            <a href="#contact" class="project-link">Private Repo</a>
+                            <a href="#contact" class="project-link">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in">
+                    <div class="project-image">🤖</div>
+                    <div class="project-content">
+                        <h3 class="project-title">ML Price Predictor</h3>
+                        <p class="project-tech">Python, TensorFlow, ML Algorithms</p>
+                        <p class="project-description">
+                            E-commerce price prediction system developed for Amazon AI/ML Hackathon 2025. Demonstrates expertise in machine learning model development and real-world problem-solving.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/harshiiika" target="_blank" class="project-link">GitHub</a>
+                            <a href="#contact" class="project-link">Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beyond Code Section -->
+    <section class="beyond-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Beyond the Code</h2>
+            <div class="interests-grid">
+                <div class="interest-item fade-in">
+                    <div class="interest-icon">🎨</div>
+                    <div class="interest-label">Art & Craft</div>
+                </div>
+                <div class="interest-item fade-in">
+                    <div class="interest-icon">💃</div>
+                    <div class="interest-label">Dancing</div>
+                </div>
+                <div class="interest-item fade-in">
+                    <div class="interest-icon">☕</div>
+                    <div class="interest-label">Coffee</div>
+                </div>
+                <div class="interest-item fade-in">
+                    <div class="interest-icon">🏃‍♀️</div>
+                    <div class="interest-label">Running</div>
+                </div>
+                <div class="interest-item fade-in">
+                    <div class="interest-icon">🗣️</div>
+                    <div class="interest-label">Debates</div>
+                </div>
+                <div class="interest-item fade-in">
+                    <div class="interest-icon">🔬</div>
+                    <div class="interest-label">Science</div>
+                </div>
+            </div>
+            <p class="beyond-tagline fade-in">Balance. Creativity. Energy.</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title fade-in">What Others Say</h2>
+            <div class="testimonials-carousel">
+                <div class="testimonial-card active">
+                    <p class="testimonial-text">
+                        "Harshika consistently delivered high-quality code and demonstrated exceptional problem-solving skills. Her ability to optimize our LMS platform reduced response times significantly."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-image">👨‍💼</div>
+                        <div class="author-info">
+                            <h4>Team Lead</h4>
+                            <p>Neologicx Resources India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Working with Harshika was a great experience. She brought fresh perspectives to our deployment pipelines and quickly adapted to our agile workflow."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-image">👩‍💻</div>
+                        <div class="author-info">
+                            <h4>Senior Engineer</h4>
+                            <p>Tweak Softwares</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "As Training & Placement Coordinator, Harshika streamlined our recruitment process and helped connect 150+ students with opportunities. Her organizational skills are outstanding."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-image">🎓</div>
+                        <div class="author-info">
+                            <h4>Department Faculty</h4>
+                            <p>GEC Bikaner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn active" onclick="showTestimonial(0)"></button>
+                <button class="carousel-btn" onclick="showTestimonial(1)"></button>
+                <button class="carousel-btn" onclick="showTestimonial(2)"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Let's Build Something Great</h2>
+            <p class="contact-tagline fade-in">Let's connect over coffee (or code ☕💻)</p>
+            
+            <div class="contact-grid">
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">📧</div>
+                    <a href="mailto:harshikasaxena01@gmail.com" class="contact-link">Email Me</a>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">💼</div>
+                    <a href="https://www.linkedin.com/in/harshika-saxena-9a113b250" target="_blank" class="contact-link">LinkedIn</a>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">💻</div>
+                    <a href="https://github.com/harshiiika" target="_blank" class="contact-link">GitHub</a>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">🧩</div>
+                    <a href="https://leetcode.com/u/HarshikaSaxena/" target="_blank" class="contact-link">LeetCode</a>
+                </div>
+            </div>
+
+            <div class="cta-buttons" style="margin-top: 3rem;">
+                <a href="HarshikaSaxena_CV.pdf" download class="btn btn-primary">Download Resume</a>
+                <a href="tel:+919216786105" class="btn btn-secondary">📞 +91-9216786105</a>
+            </div>
+
+            <p style="margin-top: 2rem; color: var(--gold); font-size: 1.1rem;">
+                🌍 Open to opportunities worldwide | Ready to relocate anywhere
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Harshika Saxena. Built with 💜 and lots of ☕</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Where logic meets creativity — that's my stack.</p>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
